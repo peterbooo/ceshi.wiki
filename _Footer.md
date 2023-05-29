@@ -1,0 +1,1 @@
+She swam toward the shore
